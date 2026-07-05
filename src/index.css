@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #1E3A5F;
+  --color-brand-secondary: #F59E0B;
+  --color-brand-bg: #F8FAFC;
+  --color-brand-text: #1E293B;
+
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-brand-text);
+  background-color: var(--color-brand-bg);
+}
+
+/* Animasi slide-down untuk mobile menu */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-mobile-menu {
+  animation: slideDown 0.25s ease-out forwards;
+}
+
+/* Override warna teks widget FreeCounterStat menjadi putih */
+#sfcfuk49hws9ghfnwxdwfhwprsy3wgds69c,
+#sfcfuk49hws9ghfnwxdwfhwprsy3wgds69c * {
+  color: #ffffff !important;
+  filter: brightness(0) invert(1);
+}
